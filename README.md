@@ -85,7 +85,7 @@ TXT Report Export
 Khin La Pyae Woon  
 AI-Enhanced Ethical Hacking | Cyber Defense | Digital Forensics | Analyze | Developing
 
-Portfolio: khinlapyaewoon-cyberdev.vercel.app  
+Portfolio: https://khinlapyaewoon-cyberdev.vercel.app  
 LinkedIn: www.linkedin.com/in/khin-la-pyae-woon-ba59183a2  
 WhatsApp: https://wa.me/qr/MJYX74CQ5VA4D1  
 
@@ -97,3 +97,4 @@ This tool is released **strictly for educational, defensive, and research purpos
 Any **offensive, exploitative, or unauthorized usage is strictly prohibited**.  
 
 ECDI v2 is designed to **analyze, educate, and strengthen defensive security posture — never to attack**.
+
